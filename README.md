@@ -82,8 +82,8 @@
 
 <!--START_SECTION:activity-->
 
-1. 🗣 Commented on [#988](https://github.com/google-antigravity/antigravity-cli/issues/988#issuecomment-5613998957) in [google-antigravity/antigravity-cli](https://github.com/google-antigravity/antigravity-cli)
-2. ❗ Opened issue [#988](https://github.com/google-antigravity/antigravity-cli/issues/988) in [google-antigravity/antigravity-cli](https://github.com/google-antigravity/antigravity-cli)
+1. 🔒 Closed issue [#573](https://github.com/psmux/psmux/issues/573) in [psmux/psmux](https://github.com/psmux/psmux)
+2. 🗣 Commented on [#573](https://github.com/psmux/psmux/issues/573#issuecomment-7314908702) in [psmux/psmux](https://github.com/psmux/psmux)
 3. ❗ Opened issue [#605](https://github.com/psmux/psmux/issues/605) in [psmux/psmux](https://github.com/psmux/psmux)
 4. 🔓 Reopened issue [#573](https://github.com/psmux/psmux/issues/573) in [psmux/psmux](https://github.com/psmux/psmux)
 5. 🗣 Commented on [#573](https://github.com/psmux/psmux/issues/573#issuecomment-5407498798) in [psmux/psmux](https://github.com/psmux/psmux)
