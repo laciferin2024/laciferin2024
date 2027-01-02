@@ -84,8 +84,8 @@
 
 1. 🗣 Commented on [#605](https://github.com/psmux/psmux/issues/605#issuecomment-7672209600) in [psmux/psmux](https://github.com/psmux/psmux)
 2. 🗣 Commented on [#573](https://github.com/psmux/psmux/issues/573#issuecomment-7672109710) in [psmux/psmux](https://github.com/psmux/psmux)
-3. 🗣 Commented on [#1](https://github.com/ideo-org/humbled/issues/1#issuecomment-7593339170) in [ideo-org/humbled](https://github.com/ideo-org/humbled)
-4. ❗ Opened issue [#1](https://github.com/ideo-org/humbled/issues/1) in [ideo-org/humbled](https://github.com/ideo-org/humbled)
+3. 🗣 Commented on [#1](https://github.com/ideo-mind/humbled/issues/1#issuecomment-7593339170) in [ideo-mind/humbled](https://github.com/ideo-mind/humbled)
+4. ❗ Opened issue [#1](https://github.com/ideo-mind/humbled/issues/1) in [ideo-mind/humbled](https://github.com/ideo-mind/humbled)
 5. 🔒 Closed issue [#573](https://github.com/psmux/psmux/issues/573) in [psmux/psmux](https://github.com/psmux/psmux)
 6. 🗣 Commented on [#573](https://github.com/psmux/psmux/issues/573#issuecomment-7314908702) in [psmux/psmux](https://github.com/psmux/psmux)
 7. 🔒 Closed issue [#573](https://github.com/psmux/psmux/issues/573) in [psmux/psmux](https://github.com/psmux/psmux)
